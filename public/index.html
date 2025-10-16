@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CutOut</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>BG Remover Pro</span>
+            </a>
+            <nav class="main-nav" id="main-nav">
+                <a href="#how-it-works">How It Works</a>
+                <a href="#faq">FAQ</a>
+                <a href="#" class="button-primary">Sign Up</a>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <h1>AI Background Remover</h1>
+                <p>Upload an image to instantly remove the background with precision.</p>
+
+                <div id="upload-box">
+                    <input type="file" id="imageUpload" accept="image/png, image/jpeg">
+                    <label for="imageUpload"><i class="fa-solid fa-cloud-arrow-up"></i> Choose an Image</label>
+                </div>
+
+                <div id="loading" class="hidden">
+                    <div class="spinner"></div>
+                    <p>Analyzing image...</p>
+                </div>
+
+                <div id="workspace" class="hidden">
+                    <div class="main-content">
+                        <div class="image-container" id="result-container">
+                            <img id="resultImage" src="" alt="Processed Image">
+                        </div>
+                        <div class="controls">
+                            <h3>Customize Background</h3>
+                            <div class="control-group">
+                                <label for="colorPicker"><i class="fa-solid fa-palette"></i> Solid Color</label>
+                                <input type="color" id="colorPicker" value="#FFFFFF">
+                            </div>
+                            <div class="control-group">
+                                <label for="backgroundUpload" class="file-label"><i class="fa-solid fa-image"></i> Upload Background</label>
+                                <input type="file" id="backgroundUpload" accept="image/png, image/jpeg">
+                                <span id="backgroundFileName">No file chosen</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="downloadBtn"><i class="fa-solid fa-download"></i> Download Image</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="info-section">
+            <h2>How It Works in 3 Simple Steps</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-icon"><i class="fa-solid fa-1"></i></div>
+                    <h3>Upload Your Image</h3>
+                    <p>Click the upload button and select any image file (JPG, PNG) from your device.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fa-solid fa-2"></i></div>
+                    <h3>AI Removes Background</h3>
+                    <p>Our powerful AI automatically detects and removes the background in seconds.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fa-solid fa-3"></i></div>
+                    <h3>Download Your Image</h3>
+                    <p>Customize with a new color or image, then download your new high-resolution photo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+             <h2>Frequently Asked Questions</h2>
+             <div class="faq-container">
+                 <details class="faq-item">
+                     <summary>What image formats are supported?</summary>
+                     <p>We currently support PNG and JPEG formats. For best results with transparent backgrounds, we recommend downloading your final image as a PNG.</p>
+                 </details>
+                 <details class="faq-item">
+                     <summary>Is the service free to use?</summary>
+                     <p>Yes, our basic background removal tool is completely free. We may offer premium features for professional users in the future.</p>
+                 </details>
+                 <details class="faq-item">
+                     <summary>Do you store my uploaded images?</summary>
+                     <p>No. Your privacy is important to us. Images are processed on our servers but are automatically deleted after one hour.</p>
+                 </details>
+             </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    BG Remover Pro
+                </a>
+                <p>&copy; 2025 CutOut. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="main.js"></script>
+</body>
+</html>
